@@ -1,4 +1,12 @@
 export function errorHandler(error, _request, response, _next) {
+  if (error.code === 11000) {
+    error.status = 409;
+    error.message = "A record with that unique value already exists";
+  } else if (error.name === "ValidationError") {
+    error.status = 400;
+  } else if (error.name === "CastError") {
+    error.status = 400;
+  }
   const requestedStatus = Number(error.status ?? error.statusCode);
   const status =
     Number.isInteger(requestedStatus) && requestedStatus >= 400 && requestedStatus <= 599
