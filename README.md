@@ -167,13 +167,31 @@ No automated unit or integration test suite is configured.
 - This repository does not include a deployment configuration, live demo, or published API URL.
 - Initial admin setup requires a database connection and private environment values.
 
-## Screenshots
+## Application Screenshots
 
-Add screenshots you capture under a folder such as `docs/screenshots/`, then replace these placeholders:
+### Student Dashboard
 
-- Public classroom availability: `<!-- screenshot placeholder -->`
-- Teacher/CR occupancy dashboard: `<!-- screenshot placeholder -->`
-- Admin classroom and staff management: `<!-- screenshot placeholder -->`
+![Student dashboard showing current classroom availability](docs/screenshots/student-dashboard.png)
+
+_Students can browse which classrooms are available or occupied without signing in._
+
+### Admin Dashboard
+
+![Admin dashboard for managing classrooms and staff accounts](docs/screenshots/admin-dashboard.png)
+
+_Admins manage classroom information and teacher and CR accounts._
+
+### Teacher Dashboard
+
+![Teacher dashboard for updating classroom occupancy](docs/screenshots/teacher-dashboard.png)
+
+_Teachers can review classroom availability and manage their own active occupancy._
+
+### Classroom Occupancy
+
+![Classroom occupancy details](docs/screenshots/classroom-occupancy.png)
+
+_Teachers and CRs provide the subject, branch, and expected end time when marking a classroom occupied._
 
 ## Code0 development experience
 
